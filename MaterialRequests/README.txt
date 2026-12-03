@@ -1,0 +1,2 @@
+ثبت درخواست مواد — Android Studio project
+Open this folder in Android Studio, use JDK 17 and install Android SDK 35. Sync Gradle, then Build > Build APK(s). Android 7.0 or later. No internet permission. Each export contains all current records; choose the same filename to replace an older export. Local records are removed when app data is cleared. No APK is included; build and device testing are required.
